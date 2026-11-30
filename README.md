@@ -10,7 +10,7 @@ npm run lint && npm run typecheck
 ```
 
 - Content lives in `src/content/*.ts`: add a project or job there, not in the components.
-- The GitHub heatmap is fetched at build time and needs `GH_CONTRIBUTIONS_TOKEN`
-  (read-only fine-grained token). Without it the section is left out.
+- The GitHub heatmap is read at build time from the public contributions page of
+  `activityGithubUser` (no token needed). If that fails the section is left out.
 - `public/og.png` is generated with `node scripts/make-og-image.mjs`.
 - Deploys via `.github/workflows/deploy.yml` on push to `main` and daily.
