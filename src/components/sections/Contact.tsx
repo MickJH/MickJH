@@ -24,10 +24,20 @@ export function Contact() {
           </h2>
         </div>
         <div className="flex flex-wrap gap-2.5">
-          <ButtonLink href={`mailto:${profile.email}`} variant="light">
+          <ButtonLink
+            href={`mailto:${profile.email}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            variant="light"
+          >
             Stuur een mail
           </ButtonLink>
-          <ButtonLink href={profile.linkedin} variant="outline-light">
+          <ButtonLink
+            href={profile.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            variant="outline-light"
+          >
             LinkedIn
           </ButtonLink>
         </div>
